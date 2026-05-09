@@ -6,17 +6,9 @@
     "enabled": true
   },
   "assets": {
-    "directory": ".",
-    "exclude": [
-      ".git",
-      ".git/**",
-      "node_modules",
-      "wrangler.*"
-    ]
+    "directory": "./public"
   },
   "compatibility_flags": [
     "nodejs_compat"
-  ],
-  "workers_dev": false,
-  "preview_urls": false
+  ]
 }
